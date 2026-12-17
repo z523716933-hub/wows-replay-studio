@@ -1,0 +1,526 @@
+{
+ "maps": {
+  "00_CO_ocean": {
+   "key": "00_CO_ocean",
+   "file": "wowsp/00_CO_ocean.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/00_CO_ocean.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 5437
+  },
+  "01_solomon_islands": {
+   "key": "01_solomon_islands",
+   "file": "wowsp/01_solomon_islands.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/01_solomon_islands.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 169263
+  },
+  "04_Archipelago": {
+   "key": "04_Archipelago",
+   "file": "wowsp/04_Archipelago.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/04_Archipelago.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 79052
+  },
+  "05_Ring": {
+   "key": "05_Ring",
+   "file": "wowsp/05_Ring.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/05_Ring.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 91697
+  },
+  "08_NE_passage": {
+   "key": "08_NE_passage",
+   "file": "wowsp/08_NE_passage.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/08_NE_passage.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 142295
+  },
+  "10_NE_big_race": {
+   "key": "10_NE_big_race",
+   "file": "wowsp/10_NE_big_race.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/10_NE_big_race.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 316829
+  },
+  "13_OC_new_dawn": {
+   "key": "13_OC_new_dawn",
+   "file": "wowsp/13_OC_new_dawn.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/13_OC_new_dawn.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 99084
+  },
+  "14_Atlantic": {
+   "key": "14_Atlantic",
+   "file": "wowsp/14_Atlantic.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/14_Atlantic.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 76065
+  },
+  "15_NE_north": {
+   "key": "15_NE_north",
+   "file": "wowsp/15_NE_north.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/15_NE_north.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 63798
+  },
+  "16_OC_bees_to_honey": {
+   "key": "16_OC_bees_to_honey",
+   "file": "wowsp/16_OC_bees_to_honey.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/16_OC_bees_to_honey.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 71069
+  },
+  "17_NA_fault_line": {
+   "key": "17_NA_fault_line",
+   "file": "wowsp/17_NA_fault_line.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/17_NA_fault_line.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 142163
+  },
+  "18_NE_ice_islands": {
+   "key": "18_NE_ice_islands",
+   "file": "wowsp/18_NE_ice_islands.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/18_NE_ice_islands.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 51511
+  },
+  "19_OC_prey": {
+   "key": "19_OC_prey",
+   "file": "wowsp/19_OC_prey.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/19_OC_prey.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 83824
+  },
+  "20_NE_two_brothers": {
+   "key": "20_NE_two_brothers",
+   "file": "wowsp/20_NE_two_brothers.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/20_NE_two_brothers.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 98089
+  },
+  "22_tierra_del_fuego": {
+   "key": "22_tierra_del_fuego",
+   "file": "wowsp/22_tierra_del_fuego.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/22_tierra_del_fuego.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 58757
+  },
+  "23_Shards": {
+   "key": "23_Shards",
+   "file": "wowsp/23_Shards.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/23_Shards.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 129717
+  },
+  "25_sea_hope": {
+   "key": "25_sea_hope",
+   "file": "wowsp/25_sea_hope.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/25_sea_hope.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 89594
+  },
+  "28_naval_mission": {
+   "key": "28_naval_mission",
+   "file": "wowsp/28_naval_mission.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/28_naval_mission.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 74747
+  },
+  "33_new_tierra": {
+   "key": "33_new_tierra",
+   "file": "wowsp/33_new_tierra.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/33_new_tierra.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 59702
+  },
+  "34_OC_islands": {
+   "key": "34_OC_islands",
+   "file": "wowsp/34_OC_islands.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/34_OC_islands.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 84002
+  },
+  "35_NE_north_winter": {
+   "key": "35_NE_north_winter",
+   "file": "wowsp/35_NE_north_winter.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/35_NE_north_winter.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 87307
+  },
+  "37_Ridge": {
+   "key": "37_Ridge",
+   "file": "wowsp/37_Ridge.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/37_Ridge.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 96743
+  },
+  "38_Canada": {
+   "key": "38_Canada",
+   "file": "wowsp/38_Canada.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/38_Canada.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 87755
+  },
+  "40_Okinawa": {
+   "key": "40_Okinawa",
+   "file": "wowsp/40_Okinawa.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/40_Okinawa.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 167134
+  },
+  "41_Conquest": {
+   "key": "41_Conquest",
+   "file": "wowsp/41_Conquest.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/41_Conquest.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 90446
+  },
+  "42_Neighbors": {
+   "key": "42_Neighbors",
+   "file": "wowsp/42_Neighbors.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/42_Neighbors.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 208605
+  },
+  "44_Path_warrior": {
+   "key": "44_Path_warrior",
+   "file": "wowsp/44_Path_warrior.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/44_Path_warrior.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 62215
+  },
+  "45_Zigzag": {
+   "key": "45_Zigzag",
+   "file": "wowsp/45_Zigzag.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/45_Zigzag.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 42077
+  },
+  "46_Estuary": {
+   "key": "46_Estuary",
+   "file": "wowsp/46_Estuary.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/46_Estuary.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 115835
+  },
+  "47_Sleeping_Giant": {
+   "key": "47_Sleeping_Giant",
+   "file": "wowsp/47_Sleeping_Giant.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/47_Sleeping_Giant.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 78011
+  },
+  "50_Gold_harbor": {
+   "key": "50_Gold_harbor",
+   "file": "wowsp/50_Gold_harbor.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/50_Gold_harbor.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 85821
+  },
+  "51_Greece": {
+   "key": "51_Greece",
+   "file": "wowsp/51_Greece.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/51_Greece.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 57829
+  },
+  "52_Britain": {
+   "key": "52_Britain",
+   "file": "wowsp/52_Britain.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/52_Britain.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 83281
+  },
+  "53_Shoreside": {
+   "key": "53_Shoreside",
+   "file": "wowsp/53_Shoreside.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/53_Shoreside.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 46418
+  },
+  "54_Faroe": {
+   "key": "54_Faroe",
+   "file": "wowsp/54_Faroe.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/54_Faroe.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 265175
+  },
+  "55_Seychelles": {
+   "key": "55_Seychelles",
+   "file": "wowsp/55_Seychelles.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/55_Seychelles.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 51912
+  },
+  "56_AngelWings": {
+   "key": "56_AngelWings",
+   "file": "wowsp/56_AngelWings.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/56_AngelWings.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 101517
+  },
+  "57_RioDeJaneiro": {
+   "key": "57_RioDeJaneiro",
+   "file": "wowsp/57_RioDeJaneiro.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/57_RioDeJaneiro.png",
+   "fetched_at": "2026-12-17 17:50:12",
+   "fetched_ts": 1797501012,
+   "size": 312624
+  },
+  "58_RidgeNew": {
+   "key": "58_RidgeNew",
+   "file": "wowsp/58_RidgeNew.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/58_RidgeNew.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 82578
+  },
+  "Dock_Kure": {
+   "key": "Dock_Kure",
+   "file": "wowsp/Dock_Kure.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/Dock_Kure.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 592996
+  },
+  "Dock_StarTrek": {
+   "key": "Dock_StarTrek",
+   "file": "wowsp/Dock_StarTrek.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/Dock_StarTrek.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 438314
+  },
+  "Dock_ocean": {
+   "key": "Dock_ocean",
+   "file": "wowsp/Dock_ocean.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/Dock_ocean.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 2817
+  },
+  "e14_ModernEra": {
+   "key": "e14_ModernEra",
+   "file": "wowsp/e14_ModernEra.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/e14_ModernEra.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 52714
+  },
+  "e15_Bermuda_Triangle": {
+   "key": "e15_Bermuda_Triangle",
+   "file": "wowsp/e15_Bermuda_Triangle.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/e15_Bermuda_Triangle.png",
+   "fetched_at": "2026-12-17 17:50:12",
+   "fetched_ts": 1797501012,
+   "size": 93623
+  },
+  "e15_Bermuda_Triangle_2": {
+   "key": "e15_Bermuda_Triangle_2",
+   "file": "wowsp/e15_Bermuda_Triangle_2.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/e15_Bermuda_Triangle_2.png",
+   "fetched_at": "2026-12-17 17:50:12",
+   "fetched_ts": 1797501012,
+   "size": 97161
+  },
+  "e15_Bermuda_Triangle_3": {
+   "key": "e15_Bermuda_Triangle_3",
+   "file": "wowsp/e15_Bermuda_Triangle_3.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/e15_Bermuda_Triangle_3.png",
+   "fetched_at": "2026-12-17 17:50:12",
+   "fetched_ts": 1797501012,
+   "size": 100787
+  },
+  "e15_Bermuda_Triangle_4": {
+   "key": "e15_Bermuda_Triangle_4",
+   "file": "wowsp/e15_Bermuda_Triangle_4.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/e15_Bermuda_Triangle_4.png",
+   "fetched_at": "2026-12-17 17:50:12",
+   "fetched_ts": 1797501012,
+   "size": 107307
+  },
+  "r01_military_navigation": {
+   "key": "r01_military_navigation",
+   "file": "wowsp/r01_military_navigation.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/r01_military_navigation.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 43793
+  },
+  "s01_NavalBase": {
+   "key": "s01_NavalBase",
+   "file": "wowsp/s01_NavalBase.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/s01_NavalBase.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 377977
+  },
+  "s02_Naval_Defense": {
+   "key": "s02_Naval_Defense",
+   "file": "wowsp/s02_Naval_Defense.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/s02_Naval_Defense.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 154499
+  },
+  "s03_Labyrinth": {
+   "key": "s03_Labyrinth",
+   "file": "wowsp/s03_Labyrinth.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/s03_Labyrinth.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 137338
+  },
+  "s06_Atoll": {
+   "key": "s06_Atoll",
+   "file": "wowsp/s06_Atoll.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/s06_Atoll.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 67989
+  },
+  "s07_Advance": {
+   "key": "s07_Advance",
+   "file": "wowsp/s07_Advance.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/s07_Advance.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 245269
+  },
+  "s09_LePVE": {
+   "key": "s09_LePVE",
+   "file": "wowsp/s09_LePVE.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/s09_LePVE.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 70814
+  },
+  "s10_USS_CL": {
+   "key": "s10_USS_CL",
+   "file": "wowsp/s10_USS_CL.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/s10_USS_CL.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 316811
+  },
+  "s12_WW2_OP1": {
+   "key": "s12_WW2_OP1",
+   "file": "wowsp/s12_WW2_OP1.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/s12_WW2_OP1.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 65952
+  },
+  "s13_WW2_OP2": {
+   "key": "s13_WW2_OP2",
+   "file": "wowsp/s13_WW2_OP2.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/s13_WW2_OP2.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 84585
+  },
+  "s14_WW2_OP3": {
+   "key": "s14_WW2_OP3",
+   "file": "wowsp/s14_WW2_OP3.png",
+   "source": "wowsp",
+   "source_url": "builtin://models/maps/minimaps/s14_WW2_OP3.png",
+   "fetched_at": "2026-12-17 17:39:22",
+   "fetched_ts": 1797500362,
+   "size": 79891
+  }
+ }
+}

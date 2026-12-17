@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WoWS Replay Studio · 个人复盘工具</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="brand-icon">⚓</span> WoWS Replay Studio</div>
+  <nav class="tabs">
+    <button class="tab-btn active" data-view="single" id="navSingle">单局分析</button>
+    <button class="tab-btn" data-view="multi" id="navMulti">多局总结</button>
+  </nav>
+  <div class="spacer"></div>
+  <div id="aiBadge" class="ai-badge">AI 未配置</div>
+  <button class="ghost-btn" id="btnSettings">⚙ 设置</button>
+</header>
+
+<main class="workspace" id="workspace">
+  <!-- ==================== 单局分析 ==================== -->
+  <section class="view active" id="view-single">
+    <aside class="single-side">
+      <div class="side-head">
+        <div class="panel-title">回放列表</div>
+        <button class="mini ghost" id="btnRefreshSingle" title="刷新列表">↻</button>
+      </div>
+      <select class="folder-select" id="singleFolderSelect" title="选择回放所在文件夹"></select>
+      <input class="search-input" id="singleSearch" placeholder="搜索回放文件名/地图/舰船…">
+      <div class="replay-list" id="singleReplayList"></div>
+    </aside>
+
+    <div class="single-main">
+      <div class="battle-header" id="singleHeader">
+        <div class="battle-title">请选择左侧回放</div>
+        <div class="battle-sub">支持单局解析、时间轴实况与 AI 复盘</div>
+      </div>
+
+      <div class="subtabs">
+        <button class="subtab active" data-subtab="live">当前地图实况</button>
+        <button class="subtab" data-subtab="summary">战斗结束总结</button>
+      </div>
+
+      <!-- 实况页 -->
+      <div class="subview active" id="tab-live">
+        <div class="live-grid">
+          <div class="panel map-panel">
+            <div class="map-head">
+              <span class="section-title" style="margin:0">战场地图</span>
+              <div class="map-head-right">
+                <span class="legend">
+                  <i class="dot self"></i>你
+                  <i class="dot ally"></i>我方
+                  <i class="dot enemy"></i>敌方
+                  <i class="dot dead"></i>阵亡
+                </span>
+                <span id="mapStatus" class="hint"></span>
+                <button class="mini" id="btnFetchMap">获取地图底图</button>
+              </div>
+            </div>
+            <div class="battle-hud" id="battleHud" style="display:none">
+              <div class="hud-top">
+                <div class="hud-score ally"><span class="hud-score-val" id="hudAllyScore">0</span></div>
+                <div class="hud-zones" id="hudZones"></div>
+                <div class="hud-score enemy"><span class="hud-score-val" id="hudEnemyScore">0</span></div>
+              </div>
+              <div class="hud-bottom">
+                <div class="hud-side ally">
+                  <span class="hud-alive" id="hudAllyAlive">存活 0/0</span>
+                  <div class="hud-icons" id="hudAllyIcons"></div>
+                </div>
+                <div class="hud-side enemy">
+                  <div class="hud-icons" id="hudEnemyIcons"></div>
+                  <span class="hud-alive" id="hudEnemyAlive">存活 0/0</span>
+                </div>
+              </div>
+            </div>
+            <div class="map-wrap"><canvas id="mapCanvas"></canvas></div>
+            <div class="map-foot" id="mapFoot">拖动下方时间条查看任意时刻 · 图标为舰种、尖端指向船头 · 敌舰仅在点亮时显示，失联后以偏白半透明标出最后位置，击沉后为偏黑不透明</div>
+          </div>
+
+          <div class="panel live-info">
+            <div class="time-readout">
+              <span id="timeLabel">00:00</span>
+              <span id="timeSub">/ 00:00</span>
+            </div>
+            <div id="selfState" class="self-card"></div>
+            <div class="section-title">该时刻舰船状态</div>
+            <div class="table-wrap state-wrap">
+              <table class="data-table" id="stateTable">
+                <thead><tr><th>玩家</th><th>舰船</th><th>HP</th><th>位置</th><th>状态</th></tr></thead>
+                <tbody id="stateBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel timeline-panel">
+          <div class="timeline-slider-wrap">
+            <input type="range" id="timelineSlider" min="0" max="100" step="0.05" value="0">
+            <div class="timeline-marks" id="timelineMarks"></div>
+          </div>
+          <div class="timeline-controls">
+            <button class="primary small" id="btnPlay">▶ 播放</button>
+            <select id="playSpeed" class="mini-select">
+              <option value="0.5">0.5×</option>
+              <option value="1" selected>1×</option>
+              <option value="2">2×</option>
+              <option value="4">4×</option>
+            </select>
+            <span class="hint" id="timelineTip">时间轴为回放时钟（含开局准备）</span>
+            <span class="spacer"></span>
+            <span class="hint">点击时间轴上的标记可快速跳转</span>
+          </div>
+          <div class="timeline-events" id="timelineEvents"></div>
+        </div>
+
+        <div class="panel ai-panel">
+          <div class="panel-head">
+            <div>
+              <b>AI 时段解读</b>
+              <span class="hint">需已有整局总结作为上下文；没有时会先生成整局总结</span>
+            </div>
+          </div>
+          <div class="segment-controls">
+            <span class="hint">解读区间（秒）</span>
+            <input type="number" id="segStartInput" class="num-input" value="0" min="0" step="1">
+            <span class="hint">→</span>
+            <input type="number" id="segEndInput" class="num-input" value="60" min="1" step="1">
+            <button class="primary" id="btnSegmentAI">解读当前时段</button>
+            <span class="hint" id="segRangeHint"></span>
+          </div>
+          <div id="segmentNotes" class="notes-list"></div>
+        </div>
+      </div>
+
+      <!-- 总结页 -->
+      <div class="subview" id="tab-summary">
+        <div class="summary-grid">
+          <div class="panel summary-text-panel">
+            <div class="panel-head">
+              <div><b>AI 整局总结</b><span class="hint" id="fullSummaryMeta"></span></div>
+              <button class="primary" id="btnFullAI">生成 AI 解读</button>
+            </div>
+            <div id="fullSummary" class="markdown-body"><div class="empty">还没有整局总结，点击右上角按钮生成。</div></div>
+          </div>
+          <div class="panel scoreboard-panel">
+            <div class="section-title">双方结算</div>
+            <div id="scoreboard" class="scoreboard"></div>
+            <div class="section-title">击杀时间线</div>
+            <div id="killTimeline" class="kill-list"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 多局总结 ==================== -->
+  <section class="view" id="view-multi">
+    <div class="panel multi-top">
+      <div class="panel-head">
+        <div>
+          <b>Replay 收录</b>
+          <span class="hint" id="libCount"></span>
+        </div>
+        <div class="btn-row">
+          <button class="mini" id="btnSelectAll">全选</button>
+          <button class="mini" id="btnSelectNone">取消全选</button>
+          <button class="primary" id="btnParseSelected">收录并解析所选</button>
+          <button class="primary" id="btnSummarySelected">生成所选单局总结</button>
+          <button class="mini" id="btnFetchMapsAll">收录已解析地图底图</button>
+          <button class="primary" id="btnProfile">生成整体总结</button>
+        </div>
+      </div>
+      <div class="library-filter-row">
+        <label for="libFolderSelect" class="hint" style="margin-left:0">当前文件夹</label>
+        <select id="libFolderSelect" class="mini-select folder-select-inline"></select>
+        <span id="libFolderHint" class="hint"></span>
+      </div>
+      <div id="libProgress" class="progress-text"></div>
+      <div class="table-wrap lib-table-wrap">
+        <table class="data-table lib-table">
+          <thead>
+            <tr>
+              <th style="width:34px"><input type="checkbox" id="libCheckAll"></th>
+              <th>文件 / 文件夹</th>
+              <th>版本</th>
+              <th>地图 / 日期</th>
+              <th>结果</th>
+              <th>舰船</th>
+              <th>伤害</th>
+              <th>击杀</th>
+              <th>单局总结</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="libBody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="panel multi-bottom">
+      <div class="panel-head">
+        <div><b>个人风格 / 特点 / 水平总结</b><span class="hint">基于所选回放的单局总结与统计</span></div>
+        <div class="hint" id="profileMeta"></div>
+      </div>
+      <div id="profileStats" class="stats-cards"></div>
+      <div id="profileSummary" class="markdown-body"><div class="empty">还没有整体总结。在上方勾选回放（或全选）后点击“生成整体总结”。</div></div>
+    </div>
+  </section>
+</main>
+
+<!-- 右侧对话抽屉 -->
+<aside class="chat-drawer" id="chatDrawer">
+  <button class="chat-toggle" id="chatToggle" title="收纳/展开对话">💬</button>
+  <div class="chat-panel">
+    <div class="chat-head">
+      <b>AI 对话</b>
+      <button class="mini" id="chatClear">清空对话</button>
+    </div>
+    <div id="chatContext" class="chat-context">未引用对局</div>
+    <div id="chatMessages" class="chat-messages">
+      <div class="chat-msg assistant">你好，我可以读取已生成的单局总结、时段解读和个人统计。你可以在左侧选择回放或时段，然后点击下方“引用当前对局 / 引用当前时段”再提问。</div>
+    </div>
+    <div class="chat-actions">
+      <button class="mini" id="btnRefBattle">引用当前对局</button>
+      <button class="mini" id="btnRefSegment">引用当前时段</button>
+      <button class="mini" id="btnClearCtx">取消引用</button>
+    </div>
+    <div class="chat-input-row">
+      <textarea id="chatInput" rows="2" placeholder="向 AI 提问… (Ctrl+Enter 发送)"></textarea>
+      <button class="primary" id="chatSend">发送</button>
+    </div>
+  </div>
+</aside>
+
+<!-- 设置弹窗 -->
+<div class="modal hidden" id="settingsModal">
+  <div class="modal-card settings-card">
+    <div class="modal-head">
+      <b>设置</b>
+      <button class="mini" id="btnCloseSettings">关闭</button>
+    </div>
+    <div class="settings-grid">
+      <div class="provider-col">
+        <div class="provider-col-head">
+          <b>API 配置</b>
+          <button class="mini" id="btnAddProvider">＋ 新增</button>
+        </div>
+        <div id="providerList" class="provider-list"></div>
+        <div class="provider-presets">
+          <div class="hint" style="margin-left:0">快速预设</div>
+          <div class="preset-row">
+            <button class="mini" data-preset="deepseek">DeepSeek</button>
+            <button class="mini" data-preset="openai">OpenAI</button>
+            <button class="mini" data-preset="anthropic">Claude</button>
+            <button class="mini" data-preset="gemini">Gemini</button>
+            <button class="mini" data-preset="ollama">Ollama</button>
+          </div>
+        </div>
+      </div>
+      <div class="provider-form">
+        <div class="form-row">
+          <label>配置名称</label>
+          <input id="editProviderName" placeholder="例如 DeepSeek / 我的中转 API">
+        </div>
+        <div class="form-row">
+          <label>接口类型</label>
+          <select id="editProviderType">
+            <option value="openai">OpenAI 兼容（/chat/completions）</option>
+            <option value="anthropic">Anthropic（/v1/messages）</option>
+            <option value="gemini">Google Gemini（generateContent）</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label>API Base</label>
+          <input id="editProviderBase" placeholder="https://api.deepseek.com/v1">
+        </div>
+        <div class="form-row">
+          <label>API Key</label>
+          <input id="editProviderKey" type="password" placeholder="本地 Ollama 可留空">
+        </div>
+        <div class="form-row">
+          <label>模型</label>
+          <input id="editProviderModel" list="modelSuggestions" placeholder="deepseek-chat / gpt-4o-mini / ...">
+          <datalist id="modelSuggestions"></datalist>
+        </div>
+        <div class="provider-actions">
+          <button class="mini primary" id="btnSetActive">设为当前使用</button>
+          <button class="mini" id="btnTestProvider">测试连接</button>
+          <button class="mini danger" id="btnDeleteProvider">删除此配置</button>
+        </div>
+        <div id="testResult" class="hint" style="margin-left:0"></div>
+      </div>
+    </div>
+    <div class="form-row">
+      <label>回放扫描目录（每行一个目录，默认工作区根目录）</label>
+      <textarea id="setDirs" rows="2" placeholder="D:\Steam\steamapps\common\World of Warships\replays"></textarea>
+    </div>
+    <div class="form-row">
+      <label>远程地图图片源 URL 模板（仅内置地图库没有的地图才使用；<code>{map_key}</code> 会替换成地图目录名，如 53_Shoreside）</label>
+      <input id="setMapSource" placeholder="https://wows.shinoaki.com/static/space_map/{map_key}/minimap.png">
+    </div>
+    <div class="form-row">
+      <label>global.mo 路径（留空自动查找游戏最新 build 的中文 global.mo；舰船命名以它为准）</label>
+      <input id="setMoPath" placeholder="自动查找">
+    </div>
+    <div class="modal-foot">
+      <span class="hint">未配置 AI 时仍可使用本地规则总结。配置保存在 studio/data/settings.json。</span>
+      <button class="primary" id="btnSaveSettings">保存设置</button>
+    </div>
+  </div>
+</div>
+
+<div id="toast" class="toast"></div>
+<div id="loadingMask" class="loading-mask hidden"><div class="spinner"></div><div id="loadingText">加载中…</div></div>
+
+<script src="/app.js"></script>
+</body>
+</html>

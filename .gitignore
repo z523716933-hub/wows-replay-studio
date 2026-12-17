@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+studio/data/battles/
+studio/data/index.json
+studio/data/profile.json
+studio/data/settings.json
+studio/data/tmp/
+studio/tmp_js.txt

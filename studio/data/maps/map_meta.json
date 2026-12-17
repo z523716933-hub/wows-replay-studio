@@ -1,0 +1,602 @@
+{
+ "00_CO_ocean": {
+  "minX": -600.0,
+  "maxX": 600.0,
+  "minZ": -600.0,
+  "maxZ": 600.0,
+  "name": "无尽之海",
+  "name_en": "Ocean"
+ },
+ "01_solomon_islands": {
+  "minX": -500.0,
+  "maxX": 500.0,
+  "minZ": -500.0,
+  "maxZ": 500.0,
+  "name": "狂鲨怒湾",
+  "name_en": "Solomon Islands"
+ },
+ "04_Archipelago": {
+  "minX": -500.0,
+  "maxX": 500.0,
+  "minZ": -500.0,
+  "maxZ": 500.0,
+  "name": "深渊之锁",
+  "name_en": "Archipelago"
+ },
+ "05_Ring": {
+  "minX": -600.0,
+  "maxX": 600.0,
+  "minZ": -600.0,
+  "maxZ": 600.0,
+  "name": "连环之岛",
+  "name_en": "Ring"
+ },
+ "08_NE_passage": {
+  "minX": -600.0,
+  "maxX": 600.0,
+  "minZ": -600.0,
+  "maxZ": 600.0,
+  "name": "风暴眼",
+  "name_en": "Strait"
+ },
+ "10_NE_big_race": {
+  "minX": -500.0,
+  "maxX": 500.0,
+  "minZ": -500.0,
+  "maxZ": 500.0,
+  "name": "狩猎峡湾",
+  "name_en": "Big Race"
+ },
+ "13_OC_new_dawn": {
+  "minX": -600.0,
+  "maxX": 600.0,
+  "minZ": -600.0,
+  "maxZ": 600.0,
+  "name": "乱礁靶场",
+  "name_en": "New Dawn"
+ },
+ "14_Atlantic": {
+  "minX": -700.0,
+  "maxX": 700.0,
+  "minZ": -700.0,
+  "maxZ": 700.0,
+  "name": "阿特拉斯海",
+  "name_en": "The Atlantic"
+ },
+ "15_NE_north": {
+  "minX": -800.0,
+  "maxX": 800.0,
+  "minZ": -800.0,
+  "maxZ": 800.0,
+  "name": "刺刀峡湾",
+  "name_en": "North"
+ },
+ "16_OC_bees_to_honey": {
+  "minX": -800.0,
+  "maxX": 800.0,
+  "minZ": -800.0,
+  "maxZ": 800.0,
+  "name": "怒海新星",
+  "name_en": "Hotspot"
+ },
+ "17_NA_fault_line": {
+  "minX": -700.0,
+  "maxX": 700.0,
+  "minZ": -700.0,
+  "maxZ": 700.0,
+  "name": "海神之击",
+  "name_en": "Fault Line"
+ },
+ "18_NE_ice_islands": {
+  "minX": -700.0,
+  "maxX": 700.0,
+  "minZ": -700.0,
+  "maxZ": 700.0,
+  "name": "冰海追击",
+  "name_en": "Islands of Ice"
+ },
+ "19_OC_prey": {
+  "minX": -700.0,
+  "maxX": 700.0,
+  "minZ": -700.0,
+  "maxZ": 700.0,
+  "name": "克拉肯之口",
+  "name_en": "Trap"
+ },
+ "20_NE_two_brothers": {
+  "minX": -700.0,
+  "maxX": 700.0,
+  "minZ": -700.0,
+  "maxZ": 700.0,
+  "name": "双峰海峡",
+  "name_en": "Two Brothers"
+ },
+ "22_tierra_del_fuego": {
+  "minX": -800.0,
+  "maxX": 800.0,
+  "minZ": -800.0,
+  "maxZ": 800.0,
+  "name": "火海炼狱",
+  "name_en": "Land of Fire"
+ },
+ "23_Shards": {
+  "minX": -700.0,
+  "maxX": 700.0,
+  "minZ": -700.0,
+  "maxZ": 700.0,
+  "name": "破碎之地",
+  "name_en": "Shards"
+ },
+ "25_sea_hope": {
+  "minX": -800.0,
+  "maxX": 800.0,
+  "minZ": -800.0,
+  "maxZ": 800.0,
+  "name": "命运之海",
+  "name_en": "Sea of Fortune"
+ },
+ "28_naval_mission": {
+  "minX": -700.0,
+  "maxX": 700.0,
+  "minZ": -700.0,
+  "maxZ": 700.0,
+  "name": "沙漠之泪",
+  "name_en": "Tears of the Desert"
+ },
+ "33_new_tierra": {
+  "minX": -400.0,
+  "maxX": 400.0,
+  "minZ": -400.0,
+  "maxZ": 400.0,
+  "name": "铁血冰原",
+  "name_en": "Polar"
+ },
+ "34_OC_islands": {
+  "minX": -400.0,
+  "maxX": 400.0,
+  "minZ": -400.0,
+  "maxZ": 400.0,
+  "name": "深渊之锁",
+  "name_en": "Islands"
+ },
+ "35_NE_north_winter": {
+  "minX": -800.0,
+  "maxX": 800.0,
+  "minZ": -800.0,
+  "maxZ": 800.0,
+  "name": "北极之光",
+  "name_en": "Northern Lights"
+ },
+ "37_Ridge": {
+  "minX": -800.0,
+  "maxX": 800.0,
+  "minZ": -800.0,
+  "maxZ": 800.0,
+  "name": "山脉锁链",
+  "name_en": "Mountain Range"
+ },
+ "38_Canada": {
+  "minX": -800.0,
+  "maxX": 800.0,
+  "minZ": -800.0,
+  "maxZ": 800.0,
+  "name": "碎钻群岛",
+  "name_en": "Shatter"
+ },
+ "40_Okinawa": {
+  "minX": -700.0,
+  "maxX": 700.0,
+  "minZ": -700.0,
+  "maxZ": 700.0,
+  "name": "巨舰之殇",
+  "name_en": "Okinawa"
+ },
+ "41_Conquest": {
+  "minX": -700.0,
+  "maxX": 700.0,
+  "minZ": -700.0,
+  "maxZ": 700.0,
+  "name": "三叉戟",
+  "name_en": "Trident"
+ },
+ "42_Neighbors": {
+  "minX": -700.0,
+  "maxX": 700.0,
+  "minZ": -700.0,
+  "maxZ": 700.0,
+  "name": "隔海相望",
+  "name_en": "Neighbors"
+ },
+ "44_Path_warrior": {
+  "minX": -800.0,
+  "maxX": 800.0,
+  "minZ": -800.0,
+  "maxZ": 800.0,
+  "name": "勇士之路",
+  "name_en": "Warrior's Path"
+ },
+ "45_Zigzag": {
+  "minX": -800.0,
+  "maxX": 800.0,
+  "minZ": -800.0,
+  "maxZ": 800.0,
+  "name": "群岛之环",
+  "name_en": "Loop"
+ },
+ "46_Estuary": {
+  "minX": -700.0,
+  "maxX": 700.0,
+  "minZ": -700.0,
+  "maxZ": 700.0,
+  "name": "河口之争",
+  "name_en": "Estuary"
+ },
+ "47_Sleeping_Giant": {
+  "minX": -700.0,
+  "maxX": 700.0,
+  "minZ": -700.0,
+  "maxZ": 700.0,
+  "name": "沉睡的巨人",
+  "name_en": "Sleeping Giant"
+ },
+ "50_Gold_harbor": {
+  "minX": -700.0,
+  "maxX": 700.0,
+  "minZ": -700.0,
+  "maxZ": 700.0,
+  "name": "多崖之港",
+  "name_en": "Haven"
+ },
+ "51_Greece": {
+  "minX": -700.0,
+  "maxX": 700.0,
+  "minZ": -700.0,
+  "maxZ": 700.0,
+  "name": "希腊",
+  "name_en": "Greece"
+ },
+ "52_Britain": {
+  "minX": -700.0,
+  "maxX": 700.0,
+  "minZ": -700.0,
+  "maxZ": 700.0,
+  "name": "阿尔法碰撞区",
+  "name_en": "Crash Zone Alpha"
+ },
+ "53_Shoreside": {
+  "minX": -700.0,
+  "maxX": 700.0,
+  "minZ": -700.0,
+  "maxZ": 700.0,
+  "name": "北方水域",
+  "name_en": "Northern Waters"
+ },
+ "54_Faroe": {
+  "minX": -800.0,
+  "maxX": 800.0,
+  "minZ": -800.0,
+  "maxZ": 800.0,
+  "name": "世界尽头",
+  "name_en": "The Faroe Islands"
+ },
+ "55_Seychelles": {
+  "minX": -800.0,
+  "maxX": 800.0,
+  "minZ": -800.0,
+  "maxZ": 800.0,
+  "name": "绿意群岛",
+  "name_en": "Seychelles"
+ },
+ "56_AngelWings": {
+  "minX": -800.0,
+  "maxX": 800.0,
+  "minZ": -800.0,
+  "maxZ": 800.0,
+  "name": "鬼门关",
+  "name_en": "Sunset Isles"
+ },
+ "58_RidgeNew": {
+  "minX": -800.0,
+  "maxX": 800.0,
+  "minZ": -800.0,
+  "maxZ": 800.0,
+  "name": "山脉锁链",
+  "name_en": "Mountain Range"
+ },
+ "Dock": {
+  "minX": -200.0,
+  "maxX": 200.0,
+  "minZ": -200.0,
+  "maxZ": 200.0,
+  "name": "Dock",
+  "name_en": "Dock"
+ },
+ "Dock_BDAY2024": {
+  "minX": -300.0,
+  "maxX": 300.0,
+  "minZ": -300.0,
+  "maxZ": 300.0,
+  "name": "Dock_BDAY2024",
+  "name_en": "Dock_BDAY2024"
+ },
+ "Dock_BDAY20242": {
+  "minX": -300.0,
+  "maxX": 300.0,
+  "minZ": -300.0,
+  "maxZ": 300.0,
+  "name": "Dock_BDAY20242",
+  "name_en": "Dock_BDAY20242"
+ },
+ "Dock_Fjords": {
+  "minX": -900.0,
+  "maxX": 900.0,
+  "minZ": -900.0,
+  "maxZ": 900.0,
+  "name": "Dock_Fjords",
+  "name_en": "Dock_Fjords"
+ },
+ "Dock_HSF": {
+  "minX": -100.0,
+  "maxX": 100.0,
+  "minZ": -100.0,
+  "maxZ": 100.0,
+  "name": "Dock_HSF",
+  "name_en": "Dock_HSF"
+ },
+ "Dock_Kure": {
+  "minX": -600.0,
+  "maxX": 600.0,
+  "minZ": -600.0,
+  "maxZ": 600.0,
+  "name": "Dock_Kure",
+  "name_en": "Dock_Kure"
+ },
+ "Dock_Rio": {
+  "minX": -500.0,
+  "maxX": 500.0,
+  "minZ": -500.0,
+  "maxZ": 500.0,
+  "name": "Dock_Rio",
+  "name_en": "Dock_Rio"
+ },
+ "Dock_Rotterdam": {
+  "minX": -500.0,
+  "maxX": 500.0,
+  "minZ": -500.0,
+  "maxZ": 500.0,
+  "name": "Dock_Rotterdam",
+  "name_en": "Dock_Rotterdam"
+ },
+ "Dock_StarTrek": {
+  "minX": -300.0,
+  "maxX": 300.0,
+  "minZ": -300.0,
+  "maxZ": 300.0,
+  "name": "Dock_StarTrek",
+  "name_en": "Dock_StarTrek"
+ },
+ "Dock_StarTrek2": {
+  "minX": -300.0,
+  "maxX": 300.0,
+  "minZ": -300.0,
+  "maxZ": 300.0,
+  "name": "Dock_StarTrek2",
+  "name_en": "Dock_StarTrek2"
+ },
+ "Dock_StarTrek3": {
+  "minX": -300.0,
+  "maxX": 300.0,
+  "minZ": -300.0,
+  "maxZ": 300.0,
+  "name": "Dock_StarTrek3",
+  "name_en": "Dock_StarTrek3"
+ },
+ "Dock_Twitch": {
+  "minX": -200.0,
+  "maxX": 200.0,
+  "minZ": -200.0,
+  "maxZ": 200.0,
+  "name": "Dock_Twitch",
+  "name_en": "Dock_Twitch"
+ },
+ "Exterior": {
+  "minX": -300.0,
+  "maxX": 300.0,
+  "minZ": -300.0,
+  "maxZ": 300.0,
+  "name": "Exterior",
+  "name_en": "Exterior"
+ },
+ "Shipyard_GERZH1": {
+  "minX": -200.0,
+  "maxX": 200.0,
+  "minZ": -200.0,
+  "maxZ": 200.0,
+  "name": "Shipyard_GERZH1",
+  "name_en": "Shipyard_GERZH1"
+ },
+ "dock_Hamburg": {
+  "minX": -200.0,
+  "maxX": 200.0,
+  "minZ": -200.0,
+  "maxZ": 200.0,
+  "name": "dock_Hamburg",
+  "name_en": "dock_Hamburg"
+ },
+ "dock_Kronstadt": {
+  "minX": -300.0,
+  "maxX": 300.0,
+  "minZ": -300.0,
+  "maxZ": 300.0,
+  "name": "dock_Kronstadt",
+  "name_en": "dock_Kronstadt"
+ },
+ "dock_Marseille": {
+  "minX": -300.0,
+  "maxX": 300.0,
+  "minZ": -300.0,
+  "maxZ": 300.0,
+  "name": "dock_Marseille",
+  "name_en": "dock_Marseille"
+ },
+ "dock_Novorossiysk": {
+  "minX": -500.0,
+  "maxX": 500.0,
+  "minZ": -500.0,
+  "maxZ": 500.0,
+  "name": "dock_Novorossiysk",
+  "name_en": "dock_Novorossiysk"
+ },
+ "dock_italy": {
+  "minX": -500.0,
+  "maxX": 500.0,
+  "minZ": -500.0,
+  "maxZ": 500.0,
+  "name": "dock_italy",
+  "name_en": "dock_italy"
+ },
+ "dock_nagasaki": {
+  "minX": -200.0,
+  "maxX": 200.0,
+  "minZ": -200.0,
+  "maxZ": 200.0,
+  "name": "dock_nagasaki",
+  "name_en": "dock_nagasaki"
+ },
+ "e14_ModernEra": {
+  "minX": -500.0,
+  "maxX": 500.0,
+  "minZ": -500.0,
+  "maxZ": 500.0,
+  "name": "极地水域",
+  "name_en": "e14_ModernEra"
+ },
+ "r01_military_navigation": {
+  "minX": -700.0,
+  "maxX": 700.0,
+  "minZ": -700.0,
+  "maxZ": 700.0,
+  "name": "还击",
+  "name_en": "r01_military_navigation"
+ },
+ "s01_NavalBase": {
+  "minX": -600.0,
+  "maxX": 600.0,
+  "minZ": -600.0,
+  "maxZ": 600.0,
+  "name": "杀人鲸",
+  "name_en": "s01_NavalBase"
+ },
+ "s02_Naval_Defense": {
+  "minX": -700.0,
+  "maxX": 700.0,
+  "minZ": -700.0,
+  "maxZ": 700.0,
+  "name": "“纽波特”海军基地",
+  "name_en": "s02_Naval_Defense"
+ },
+ "s03_Labyrinth": {
+  "minX": -700.0,
+  "maxX": 700.0,
+  "minZ": -700.0,
+  "maxZ": 700.0,
+  "name": "迷宫",
+  "name_en": "s03_Labyrinth"
+ },
+ "s06_Atoll": {
+  "minX": -800.0,
+  "maxX": 800.0,
+  "minZ": -800.0,
+  "maxZ": 800.0,
+  "name": "鲁昂环礁",
+  "name_en": "s06_Atoll"
+ },
+ "s07_Advance": {
+  "minX": -500.0,
+  "maxX": 500.0,
+  "minZ": -500.0,
+  "maxZ": 500.0,
+  "name": "巽他群岛",
+  "name_en": "s07_Advance"
+ },
+ "s09_LePVE": {
+  "minX": -700.0,
+  "maxX": 700.0,
+  "minZ": -700.0,
+  "maxZ": 700.0,
+  "name": "赫尔墨斯",
+  "name_en": "s09_LePVE"
+ },
+ "s10_USS_CL": {
+  "minX": -800.0,
+  "maxX": 800.0,
+  "minZ": -800.0,
+  "maxZ": 800.0,
+  "name": "奥古斯塔皇后湾",
+  "name_en": "s10_USS_CL"
+ },
+ "s12_WW2_OP1": {
+  "minX": -800.0,
+  "maxX": 800.0,
+  "minZ": -800.0,
+  "maxZ": 800.0,
+  "name": "白海",
+  "name_en": "s12_WW2_OP1"
+ },
+ "s13_WW2_OP2": {
+  "minX": -700.0,
+  "maxX": 700.0,
+  "minZ": -700.0,
+  "maxZ": 700.0,
+  "name": "所罗门群岛",
+  "name_en": "s13_WW2_OP2"
+ },
+ "s14_WW2_OP3": {
+  "minX": -700.0,
+  "maxX": 700.0,
+  "minZ": -700.0,
+  "maxZ": 700.0,
+  "name": "环礁",
+  "name_en": "s14_WW2_OP3"
+ },
+ "57_RioDeJaneiro": {
+  "minX": -700.0,
+  "maxX": 700.0,
+  "minZ": -700.0,
+  "maxZ": 700.0,
+  "name": "海湾突袭",
+  "name_en": "Raider's Bay"
+ },
+ "e15_Bermuda_Triangle": {
+  "minX": -800.0,
+  "maxX": 800.0,
+  "minZ": -800.0,
+  "maxZ": 800.0,
+  "name": "阴森群岛",
+  "name_en": "Grim Islands"
+ },
+ "e15_Bermuda_Triangle_2": {
+  "minX": -800.0,
+  "maxX": 800.0,
+  "minZ": -800.0,
+  "maxZ": 800.0,
+  "name": "阴森群岛",
+  "name_en": "Grim Islands"
+ },
+ "e15_Bermuda_Triangle_3": {
+  "minX": -800.0,
+  "maxX": 800.0,
+  "minZ": -800.0,
+  "maxZ": 800.0,
+  "name": "阴森群岛",
+  "name_en": "Grim Islands"
+ },
+ "e15_Bermuda_Triangle_4": {
+  "minX": -800.0,
+  "maxX": 800.0,
+  "minZ": -800.0,
+  "maxZ": 800.0,
+  "name": "阴森群岛",
+  "name_en": "Grim Islands"
+ }
+}
